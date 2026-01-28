@@ -1,0 +1,14 @@
+/*Annabelle Germond - 01/28-2026 */
+
+h1 {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 3em;
+}
+
+.sample-class {
+    color:#FF7F50; /* Hex Color */
+}
+
+#footer {
+    font-size: 0.9em;
+}
